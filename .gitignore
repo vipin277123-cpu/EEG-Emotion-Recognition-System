@@ -1,0 +1,16 @@
+tfenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+saved_models/*.h5
+
+results/
+
+Datasets/
+saved_models/
+results/
+tfenv/
+__pycache__/
+*.pyc
